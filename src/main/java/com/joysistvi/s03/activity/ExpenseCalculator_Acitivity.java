@@ -1,6 +1,6 @@
 package com.joysistvi.s03.activity;
 
-public class ExpenseCalculator_Acitivity {
+public class ExpenseCalculator_Activity {
     public static void main(String[] args) {
 
         double income = 50000;
