@@ -1,6 +1,6 @@
 package com.joysistvi.s04.activity;
 
-public class TernaryOperator_Activity {
+public class Operator_Activity {
     public static void main(String[] args) {
         int age = 18;
         boolean hasValidID = true;
