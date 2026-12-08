@@ -29,7 +29,7 @@ public class StringMethods_Activity {
         String updatedMessage = message.replace("Web", "App");
         System.out.println("replace(): " + updatedMessage);
 
-        char[] letters = "CODE".toCharArray();
+        char[] letters = "FRANZ".toCharArray();
         System.out.println("toCharArray(): " + Arrays.toString(letters));
 
         double price = 499.75;
