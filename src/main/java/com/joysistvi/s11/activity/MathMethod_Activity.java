@@ -2,9 +2,6 @@ package com.joysistvi.s11.activity;
 
 public class MathMethod_Activity {
     public static void main(String[] args) {
-        System.out.println("*|#################################################|*");
-        System.out.println("*|           JAVA MATH METHODS ACTIVITY            |*");
-        System.out.println("*|#################################################|*");
 
         //  Math.sqrt() - Square Display Board
         // Finds the side length of a square board using its area.
@@ -17,18 +14,11 @@ public class MathMethod_Activity {
 
         //  Math.round() - Internet Data Usage
         // Rounds the measured data usage to the nearest whole GB.
-        double dataUsage = 3.7;
+        double dataUsage = 3.7231232131231231231;
 
         System.out.println("\n\n INTERNET DATA USAGE");
         System.out.println("Measured Usage: " + dataUsage + " GB"); //concatenation
         System.out.println("Rounded Usage: " + Math.round(dataUsage) + " GB");
-
-
-        System.out.println("*|#################################################|*");
-        System.out.println("*               END OF MATH METHODS                |*");
-        System.out.println("*|#################################################|*");
-
-
 
 
 
