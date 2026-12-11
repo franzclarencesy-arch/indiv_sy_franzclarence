@@ -1,0 +1,101 @@
+package com.joysistvi.s13.activity;
+
+public class UserAccount {
+
+    // Private data members
+    private String firstName;
+    private String middleName;
+    private String lastName;
+    private String address;
+    private String email;
+    private String password;
+
+    // Parameterized constructor
+    public UserAccount(String firstName, String middleName,
+                       String lastName, String address,
+                       String email, String password) {
+
+        this.setFirstName(firstName);
+        this.setMiddleName(middleName);
+        this.setLastName(lastName);
+        this.setAddress(address);
+        this.setEmail(email);
+        this.setPassword(password);
+    }
+
+    // Getter and setter for firstName
+    public String getFirstName() {
+        return firstName;
+    }
+
+    public void setFirstName(String firstName) {
+        this.firstName = firstName;
+    }
+
+    // Getter and setter for middleName
+    public String getMiddleName() {
+        return middleName;
+    }
+
+    public void setMiddleName(String middleName) {
+        this.middleName = middleName;
+    }
+
+    // Getter and setter for lastName
+    public String getLastName() {
+        return lastName;
+    }
+
+    public void setLastName(String lastName) {
+        this.lastName = lastName;
+    }
+
+    // Getter and setter for address
+    public String getAddress() {
+        return address;
+    }
+
+    public void setAddress(String address) {
+        this.address = address;
+    }
+
+    // Getter and setter for email
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        if (email != null && email.contains("@")) {
+            this.email = email;
+        } else {
+            this.email = null;
+            System.out.println("Invalid email format.");
+        }
+    }
+
+    // Getter and setter for password
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        if (password != null && password.length() > 8) {
+            this.password = password;
+        } else {
+            this.password = null;
+            System.out.println(
+                    "Password must be longer than 8 characters."
+            );
+        }
+    }
+
+    // Override toString()
+    @Override
+    public String toString() {
+        return "=== Account Details ===\n"
+                + "Full Name: " + firstName + " "
+                + middleName + " " + lastName + "\n"
+                + "Email: " + email + "\n"
+                + "Address: " + address + "\n";
+    }
+}
